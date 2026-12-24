@@ -117,3 +117,6 @@ These are shown as **Not available** in the dashboard:
 ## Next steps
 
 Support for REST API 1.3-rev3 (VBR 13.2) will be considered once the new API has been checked against a real server.
+
+## Feedback
+Free and open source. If you make a change or improvement, I'd love to hear about it: please open an issue or pull request.
